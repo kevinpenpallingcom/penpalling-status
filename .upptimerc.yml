@@ -3,6 +3,10 @@ owner: kevinpenpallingcom
 repo: penpalling-status
 
 sites:
+  - name: Penpalling API
+    url: https://api.penpalling.com/health
+    expectedStatusCodes:
+      - 200
   - name: Penpalling API (staging)
     url: https://api-staging.penpalling.com/health
     expectedStatusCodes:
